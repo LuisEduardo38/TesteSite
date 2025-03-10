@@ -28,7 +28,7 @@
 #footer{
     grid-area: footer;
 }
-@media (min-width: 700px){
+@media (min-width: 360px){
     #wrapper{
         grid-template-columns: 1fr;
         grid-template-areas: 
@@ -47,7 +47,7 @@
         align-items: center;
     }
 }
-@media (min-width: 900px){
+@media (min-width: 800px){
     #wrapper{
         grid-template-columns: 35% 65%;
         grid-template-areas: 

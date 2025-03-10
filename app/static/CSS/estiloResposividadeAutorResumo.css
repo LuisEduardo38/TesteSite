@@ -40,7 +40,7 @@
 #footer{
     grid-area: footer;
 }
-@media (min-width: 700px){
+@media (min-width: 360px){
     #wrapper{
         grid-template-columns: 1fr;
         grid-template-areas: 
@@ -73,7 +73,7 @@
         padding: 5px;
     }
 }
-@media (min-width: 900px){
+@media (min-width: 800px){
     #wrapper{
         grid-template-columns: 30% 40% 30%;
         grid-template-areas: 

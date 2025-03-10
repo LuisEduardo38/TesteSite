@@ -16,7 +16,7 @@
 #footer{
     grid-area: footer;
 }
-@media (min-width: 700px){
+@media (min-width: 360px){
     #wrapper{
         grid-template-columns: 1fr;
         grid-template-areas: 
@@ -37,7 +37,7 @@
         flex-direction: column;
     }
 }
-@media (min-width: 900px){
+@media (min-width: 800px){
     #wrapper{
         grid-template-columns: auto;
         grid-template-areas: 
