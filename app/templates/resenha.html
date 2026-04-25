@@ -11,16 +11,16 @@
 {% block conteudo %}
             <div id="primeiroBloco">
                 <img img src="{{ livroEscolhido.capa.url }}" style="max-width: 100px">
-                <p>Título:</br>{{ livroEscolhido.titulo }}</p>
+                <p>Título:<br>{{ livroEscolhido.titulo }}</p>
                 <p>
-                    Gênero:</br>{% for genero in livroEscolhido.generoLivro.all %}
+                    Gênero:<br>{% for genero in livroEscolhido.generoLivro.all %}
                         {{ genero.descricao }},
                         {% endfor %}
                 </p>
             </div>
             <div id="segundoBloco">
                 <p>
-                    Autor(a): {{ livroEscolhido.autor.nome }}</br>
+                    Autor(a): {{ livroEscolhido.autor.nome }}<br>
                     Lançamento: {{livroEscolhido.lancamento}}
                 </p>
             </div>
@@ -43,7 +43,9 @@
             </div>
             <div id="primeiraIMG">
                 <div>
-                    <img src="{{ livroEscolhido.imagem01.url }}" alt="primeiraIMG">
+                    {% if livroEscolhido.imagem01 %}
+                        <img src="{{ livroEscolhido.imagem01.url }}" alt="primeiraIMG">
+                    {% endif %}
                 </div>
             </div>
             <div id="desenvolvimento">
@@ -51,7 +53,9 @@
             </div>
             <div id="segundaIMG">
                 <div>
-                    <img src="{{ livroEscolhido.imagem02.url }}" alt="segundaIMG">
+                    {% if livroEscolhido.imagem02 %}
+                        <img src="{{ livroEscolhido.imagem02.url }}" alt="segundaIMG">
+                    {% endif %}
                 </div>
             </div>
             <div id="conclusao">

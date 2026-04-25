@@ -16,7 +16,7 @@
 #footer{
     grid-area: footer;
 }
-@media (min-width: 360px){
+@media (min-width: 800px){
     #wrapper{
         grid-template-columns: 100%;
         grid-template-areas: 
@@ -31,10 +31,16 @@
         flex-direction: column;
         align-items: center;
     }
+    body {
+        background-image: url("/static/img/FundoCelular.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
 }
-@media (min-width: 800px){
+@media (min-width: 1000px){
     #wrapper{
-        grid-template-columns: 1fr 1fr ;
+        grid-template-columns: 40% 60% ;
         grid-template-areas: 
         'header header'
         'nav nav'

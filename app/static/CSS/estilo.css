@@ -12,11 +12,24 @@ h2{
     display: grid;
 }
 body{
-    background-color: #3A606E;
+    background-image: url("/static/img/FundoComputador.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position:center;
     padding: 5px;
+    opacity: 0.92;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: -1;
 }
 #header{
     background-color: #828E82;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
 }
 #header h1{
     text-align: center;
@@ -33,7 +46,8 @@ body{
     list-style: none;
 }
 #nav li a{
-    padding: 5px 10px; 
+    font-size: 20px;
+    padding: 10px 30px; 
     margin: 0;
     text-decoration: none;
     background: #3A606E;
@@ -47,7 +61,13 @@ body{
     background-color: #828E82;
     padding: 10px;
 }
+#fotos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 #fotos img{
+    justify-items: center;
     border-radius: 20px;
 }
 #texto{
@@ -60,6 +80,8 @@ body{
 }
 #footer{
     background-color: #AAAE8E;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
 }
 #footer h4{
     text-align: center;
